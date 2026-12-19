@@ -1,1 +1,53 @@
-/build
+# Gradle
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing and private configuration
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misplaced Gradle cache directories
+/8.13/
+/buildOutputCleanup/
+/vcs-1/
+/caches/
+/file-system.probe
+/config.properties
+/AndroidProjectSystem.xml
+/compiler.xml
+/deploymentTargetSelector.xml
+/gradle.xml
+/migrations.xml
+/misc.xml
+/render.experimental.xml
+/runConfigurations.xml
+/studiobot.xml
+/workspace.xml
